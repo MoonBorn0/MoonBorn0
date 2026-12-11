@@ -101,8 +101,8 @@ Be the first to sign!
 
 <a href="https://moonborn0.github.io/MoonBorn0/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-30-dark.svg" />
-  <img alt="Contributions in the last 30 days" src="assets/contrib-30-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-30-dark.svg" />
+  <img alt="Contributions in the last 30 days" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-30-light.svg" width="100%" />
 </picture>
 </a>
 
@@ -112,8 +112,8 @@ Be the first to sign!
 
 <a href="https://moonborn0.github.io/MoonBorn0/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-90-dark.svg" />
-  <img alt="Contributions in the last 90 days" src="assets/contrib-90-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-90-dark.svg" />
+  <img alt="Contributions in the last 90 days" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-90-light.svg" width="100%" />
 </picture>
 </a>
 
@@ -125,8 +125,8 @@ Be the first to sign!
 
 <a href="https://moonborn0.github.io/MoonBorn0/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-365-dark.svg" />
-  <img alt="Contribution heatmap for the last 365 days" src="assets/contrib-365-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-365-dark.svg" />
+  <img alt="Contribution heatmap for the last 365 days" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-365-light.svg" width="100%" />
 </picture>
 </a>
 
