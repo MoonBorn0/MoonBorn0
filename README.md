@@ -44,3 +44,18 @@ Our team project brings format checks, forgery signals, person counts and age es
 [Explore the Python modules → proje-ii](https://github.com/MoonBorn0/proje-ii)
 
 </details>
+
+## Contribution activity
+
+![MoonBorn0 yearly contribution calendar](https://ghchart.rshah.org/278567/MoonBorn0)
+
+**Four weeks in focus** · 265 contributions from 13 November through 10 December 2026.
+
+| Week | Contributions | Weekly activity |
+| :--- | ---: | :--- |
+| 13–19 Nov | 9 | ▰ |
+| 20–26 Nov | 124 | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
+| 27 Nov – 3 Dec | 63 | ▰▰▰▰▰▰▰▰▰ |
+| 4–10 Dec | 69 | ▰▰▰▰▰▰▰▰▰▰ |
+
+[Explore daily contributions on GitHub](https://github.com/MoonBorn0#js-contribution-activity)
