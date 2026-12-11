@@ -5,6 +5,48 @@
 
 Merhaba! I build tools for the moments that interrupt a developer’s day. DevVault started with a familiar question: *which project had that snippet?* Now I can find it from any Windows app with <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd>.
 
+## Contribution activity
+
+<a href="https://moonborn0.github.io/MoonBorn0/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-30-dark.svg" />
+  <img alt="Contributions in the last 30 days" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-30-light.svg" width="100%" />
+</picture>
+</a>
+
+<details>
+<summary><b>📊 Last 90 days</b></summary>
+<br />
+
+<a href="https://moonborn0.github.io/MoonBorn0/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-90-dark.svg" />
+  <img alt="Contributions in the last 90 days" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-90-light.svg" width="100%" />
+</picture>
+</a>
+
+</details>
+
+<details>
+<summary><b>🗓️ Last 365 days</b></summary>
+<br />
+
+<a href="https://moonborn0.github.io/MoonBorn0/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-365-dark.svg" />
+  <img alt="Contribution heatmap for the last 365 days" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-365-light.svg" width="100%" />
+</picture>
+</a>
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/output/snake-dark.svg" />
+  <img alt="A snake eating the contribution calendar" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/output/snake.svg" />
+</picture>
+
+<sub>Cards refresh every 6 hours · click a card to open the <a href="https://moonborn0.github.io/MoonBorn0/">interactive calendar</a></sub>
+
 ## 🔭 Under the hood · LojistikDepo
 
 **Why did a vehicle list weigh 14 MB?** Each vehicle carried its delivery history and route coordinates into the response. The list now returns active deliveries, and the map fetches routes separately.
@@ -96,45 +138,3 @@ Be the first to sign!
 - 🔨 Pushed to [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) — STD: gerçek sonuçlar, yeni test durumları US5, US6, arayüz ve 46 whit… · 2026-12-07
 - 🎉 Merged PR in [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) · 2026-12-08
 <!-- ACTIVITY:END -->
-
-## Contribution activity
-
-<a href="https://moonborn0.github.io/MoonBorn0/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-30-dark.svg" />
-  <img alt="Contributions in the last 30 days" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-30-light.svg" width="100%" />
-</picture>
-</a>
-
-<details>
-<summary><b>📊 Last 90 days</b></summary>
-<br />
-
-<a href="https://moonborn0.github.io/MoonBorn0/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-90-dark.svg" />
-  <img alt="Contributions in the last 90 days" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-90-light.svg" width="100%" />
-</picture>
-</a>
-
-</details>
-
-<details>
-<summary><b>🗓️ Last 365 days</b></summary>
-<br />
-
-<a href="https://moonborn0.github.io/MoonBorn0/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-365-dark.svg" />
-  <img alt="Contribution heatmap for the last 365 days" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/contrib-365-light.svg" width="100%" />
-</picture>
-</a>
-
-</details>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/output/snake-dark.svg" />
-  <img alt="A snake eating the contribution calendar" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/output/snake.svg" />
-</picture>
-
-<sub>Cards refresh every 6 hours · click a card to open the <a href="https://moonborn0.github.io/MoonBorn0/">interactive calendar</a></sub>
