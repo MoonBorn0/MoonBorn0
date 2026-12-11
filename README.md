@@ -99,13 +99,42 @@ Be the first to sign!
 
 ## Contribution activity
 
+<a href="https://moonborn0.github.io/MoonBorn0/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-30-dark.svg" />
+  <img alt="Contributions in the last 30 days" src="assets/contrib-30-light.svg" width="100%" />
+</picture>
+</a>
+
+<details>
+<summary><b>📊 Last 90 days</b></summary>
+<br />
+
+<a href="https://moonborn0.github.io/MoonBorn0/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-90-dark.svg" />
+  <img alt="Contributions in the last 90 days" src="assets/contrib-90-light.svg" width="100%" />
+</picture>
+</a>
+
+</details>
+
+<details>
+<summary><b>🗓️ Last 365 days</b></summary>
+<br />
+
+<a href="https://moonborn0.github.io/MoonBorn0/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-365-dark.svg" />
+  <img alt="Contribution heatmap for the last 365 days" src="assets/contrib-365-light.svg" width="100%" />
+</picture>
+</a>
+
+</details>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/output/snake-dark.svg" />
   <img alt="A snake eating the contribution calendar" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/output/snake.svg" />
 </picture>
 
-**[Open the interactive contribution calendar ↗](https://moonborn0.github.io/MoonBorn0/)**
-
-Switch between 30, 90 and 365 days. Select a day to see its contribution count, or compare total contributions and active days across periods.
-
-[Explore activity on GitHub](https://github.com/MoonBorn0#js-contribution-activity-description)
+<sub>Cards refresh every 6 hours · click a card to open the <a href="https://moonborn0.github.io/MoonBorn0/">interactive calendar</a></sub>
