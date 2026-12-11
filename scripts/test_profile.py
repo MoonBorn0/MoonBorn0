@@ -457,6 +457,18 @@ class TestActivity(unittest.TestCase):
         self.assertIn("Opened PR in [MoonBorn0/LearnWordGame]", rendered)
         self.assertIn("Merged PR in [MoonBorn0/LearnWordGame]", rendered)
 
+    def test_activity_collapses_repeated_pushes_same_day(self) -> None:
+        def push(day: str, msg: str, repo: str = "MoonBorn0/LojistikDepo") -> dict:
+            return {"type": "PushEvent", "repo": {"name": repo}, "created_at": f"{day}T10:00:00Z",
+                    "payload": {"commits": [{"message": msg}]}}
+
+        events = [push("2026-12-11", "newest"), push("2026-12-11", "older"),
+                  push("2026-12-11", "other repo", "MoonBorn0/kalfa"), push("2026-12-10", "yesterday")]
+        bullets = [l for l in profile.render_activity(events).splitlines() if l.startswith("- ")]
+        self.assertEqual(len(bullets), 3)
+        self.assertIn("newest", bullets[0])
+        self.assertNotIn("older", "\n".join(bullets))
+
 
 class TestReadmeAndCli(unittest.TestCase):
     def _make_temp_repo(self) -> tempfile.TemporaryDirectory[str]:

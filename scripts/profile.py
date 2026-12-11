@@ -568,13 +568,56 @@ def format_activity_event(event: dict[str, Any]) -> str | None:
     return None
 
 
+def enrich_push_messages(events: list[dict[str, Any]], token: str | None = None, max_lookups: int = 10) -> None:
+    """The events API no longer includes commits in PushEvent; look up the head commit message."""
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": f"{OWNER}-profile-bot"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    lookups = 0
+    seen: set[tuple[str, str]] = set()
+    for event in events:
+        if lookups >= max_lookups:
+            break
+        payload = event.get("payload") or {}
+        repo_name = str((event.get("repo") or {}).get("name") or "")
+        head = str(payload.get("head") or "")
+        if event.get("type") != "PushEvent" or payload.get("commits") or not head:
+            continue
+        key = (repo_name, str(event.get("created_at") or "")[:10])
+        if key in seen:  # render_activity shows only the newest push per repo and day
+            continue
+        seen.add(key)
+        if not REPO_NAME_RE.fullmatch(repo_name) or not re.fullmatch(r"[0-9a-f]{7,40}", head):
+            continue
+        lookups += 1
+        try:
+            request = Request(f"https://api.github.com/repos/{repo_name}/commits/{head}", headers=headers)
+            with urlopen(request, timeout=20) as response:
+                commit = json.loads(response.read().decode("utf-8"))
+            message = str((commit.get("commit") or {}).get("message") or "")
+        except Exception:
+            continue
+        if message:
+            payload["commits"] = [{"message": message}]
+
+
 def render_activity(events: list[dict[str, Any]], limit: int = ACTIVITY_LIMIT) -> str:
     items: list[str] = []
+    seen: set[tuple[str, str, str]] = set()
     for event in events:
         if len(items) >= limit:
             break
+        # Show at most one line per event type, repo and day so a busy day doesn't fill the list.
+        key = (
+            str(event.get("type") or ""),
+            str((event.get("repo") or {}).get("name") or ""),
+            str(event.get("created_at") or "")[:10],
+        )
+        if key in seen:
+            continue
         formatted = format_activity_event(event)
         if formatted:
+            seen.add(key)
             items.append(formatted)
 
     lines = [
@@ -636,6 +679,7 @@ def cmd_issue(root: Path, today: str | None = None) -> int:
 def cmd_activity(root: Path) -> int:
     token = os.environ.get("GITHUB_TOKEN", "").strip() or None
     events = fetch_public_events(OWNER, token=token)
+    enrich_push_messages(events, token=token)
     readme_path = root / "README.md"
     update_readme_sections(readme_path, {"ACTIVITY": render_activity(events)})
     return 0

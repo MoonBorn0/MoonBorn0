@@ -90,15 +90,19 @@ Be the first to sign!
 
 *Updated automatically every 6 hours.*
 
-- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) · 2026-12-11
-- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) · 2026-12-11
-- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) · 2026-12-11
-- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) · 2026-12-11
-- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) · 2026-12-11
-- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) · 2026-12-10
+- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Drone teslimatları kutusu açılışta son teslimatları gösteriyor · 2026-12-11
+- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Arayüz operasyon merkezi tasarımına geçirildi · 2026-12-10
+- 🔨 Pushed to [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) — Görev panosu ekran görüntüsü 30 · 2026-12-08
+- 🔨 Pushed to [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) — STD: gerçek sonuçlar, yeni test durumları US5, US6, arayüz ve 46 whit… · 2026-12-07
+- 🎉 Merged PR in [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) · 2026-12-08
 <!-- ACTIVITY:END -->
 
 ## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/output/snake-dark.svg" />
+  <img alt="A snake eating the contribution calendar" src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/output/snake.svg" />
+</picture>
 
 **[Open the interactive contribution calendar ↗](https://moonborn0.github.io/MoonBorn0/)**
 
