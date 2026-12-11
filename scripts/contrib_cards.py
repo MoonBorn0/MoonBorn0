@@ -526,8 +526,7 @@ def render_card(days: list[tuple[str, int]], period: int, theme: str) -> str:
         "    .stat-val { animation: fade-up 0.45s ease-out both; }\n"
         "    .best-label { animation: fade-in 0.35s ease-out 0.95s both; }\n"
         "    .bar { transform-box: fill-box; transform-origin: bottom; animation: bar-grow 0.55s cubic-bezier(0.22, 1, 0.36, 1) both; }\n"
-        "    .cell { transform-box: fill-box; transform-origin: center; animation: cell-in 0.35s ease-out both; }\n"
-        "    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }"
+        "    .cell { transform-box: fill-box; transform-origin: center; animation: cell-in 0.35s ease-out both; }"
     )
 
     streak_unit = "day" if current_streak == 1 else "days"

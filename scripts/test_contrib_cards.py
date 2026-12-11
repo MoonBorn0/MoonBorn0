@@ -172,9 +172,9 @@ class TestRenderCard(unittest.TestCase):
                     self.assertIn(f"last {period} days", title_el.text)
                     self.assertIn("active days", title_el.text)
 
-                    # Animation and reduced motion requirements.
+                    # Animations play for every viewer (owner's choice).
                     self.assertIn("@keyframes", svg)
-                    self.assertIn("prefers-reduced-motion", svg)
+                    self.assertNotIn("prefers-reduced-motion", svg)
 
                     # GitHub <img> SVG safety constraints.
                     lower = svg.lower()
