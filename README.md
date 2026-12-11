@@ -1,4 +1,4 @@
-![Rotating ASCII moon and cycling project terminal](https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/moonborn-orbit.gif)
+![Orbital terminal with a rotating ASCII crescent from the Turkish flag and cycling projects](https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/orbit.svg)
 
 **Latest commits**  
 [![DevSnippetManager last commit](https://img.shields.io/github/last-commit/MoonBorn0/DevSnippetManager?label=DevSnippetManager&color=278567)](https://github.com/MoonBorn0/DevSnippetManager/commits) [![LojistikDepo last commit](https://img.shields.io/github/last-commit/MoonBorn0/LojistikDepo?label=LojistikDepo&color=278567)](https://github.com/MoonBorn0/LojistikDepo/commits) [![LearnWordGame last commit](https://img.shields.io/github/last-commit/MoonBorn0/LearnWordGame?label=LearnWordGame&color=278567)](https://github.com/MoonBorn0/LearnWordGame/commits)
