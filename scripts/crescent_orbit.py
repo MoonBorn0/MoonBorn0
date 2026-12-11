@@ -17,7 +17,7 @@ OUT = ROOT / "orbit.svg"
 FRAMES = 24
 SPIN_SECONDS = 6
 COLS, ROWS = 43, 24
-X0, Y0, LINE = 29, 73, 9
+X0, Y0, LINE = 29, 57, 9  # Y0 centres the crescent between the dividers at y=42 and y=281
 RAMP = ".,:;-~=+*#%@"
 COLOR = "#f2f5f3"  # the flag's crescent is white
 
