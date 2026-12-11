@@ -45,6 +45,54 @@ Our team project brings format checks, forgery signals, person counts and age es
 
 </details>
 
+<!-- MOONFOUR:START -->
+## 🌗 Moon Four · play with me
+
+Click a column to drop a moon. It opens an issue — press **Submit new issue** and the board updates in about a minute.
+
+**Turn:** 🌕 Full Moon · **Last move:** None yet
+
+| [1](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C1&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) | [2](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C2&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) | [3](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C3&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) | [4](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C4&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) | [5](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C5&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) | [6](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C6&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) | [7](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C7&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
+| ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
+| ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
+| ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
+| ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
+| ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
+
+**Totals:** 🌕 Full Moon 0 · 🌑 New Moon 0 · 🤝 Draws 0
+
+<details>
+<summary><b>🏆 Leaderboard & recent games</b></summary>
+
+**Most moves (top 5)**
+
+No moves recorded yet.
+
+**Recent games (last 5)**
+
+No completed games yet.
+
+</details>
+<!-- MOONFOUR:END -->
+
+<!-- GUESTBOOK:START -->
+## ✍️ Guestbook
+
+[Sign the guestbook](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=guestbook%7CHello%20from%20...&body=Write+your+message+in+the+title+after+guestbook%7C)
+
+Be the first to sign!
+<!-- GUESTBOOK:END -->
+
+<!-- ACTIVITY:START -->
+## ⚡ Recently
+
+*Updated automatically every 6 hours.*
+
+*No recent public activity yet.*
+<!-- ACTIVITY:END -->
+
 ## Contribution activity
 
 **[Open the interactive contribution calendar ↗](https://moonborn0.github.io/MoonBorn0/)**

@@ -1,0 +1,56 @@
+name: Profile Interaction
+
+on:
+  issues:
+    types: [opened]
+
+concurrency:
+  group: profile-interact
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  interact:
+    if: startsWith(github.event.issue.title, 'four|') || startsWith(github.event.issue.title, 'guestbook|')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Process issue
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_FILE: /tmp/profile-comment.md
+        run: python scripts/profile.py issue
+
+      - name: Commit and push changes
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ README.md
+          git diff --cached --quiet || (
+            git commit -m "Update profile from issue #${ISSUE_NUMBER}" &&
+            ((git pull --rebase && git push) || (sleep 2 && git pull --rebase && git push))
+          )
+
+      - name: Comment and close issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_FILE: /tmp/profile-comment.md
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body-file "$COMMENT_FILE"
+          gh issue close "$ISSUE_NUMBER"
