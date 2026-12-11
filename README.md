@@ -47,15 +47,8 @@ Our team project brings format checks, forgery signals, person counts and age es
 
 ## Contribution activity
 
-![MoonBorn0 yearly contribution calendar](https://ghchart.rshah.org/278567/MoonBorn0)
+**[Open the interactive contribution calendar ↗](https://moonborn0.github.io/MoonBorn0/)**
 
-**Four weeks in focus** · 265 contributions from 13 November through 10 December 2026.
+Switch between 30, 90 and 365 days. Select a day to see its contribution count, or compare total contributions and active days across periods.
 
-| Week | Contributions | Weekly activity |
-| :--- | ---: | :--- |
-| 13–19 Nov | 9 | ▰ |
-| 20–26 Nov | 124 | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
-| 27 Nov – 3 Dec | 63 | ▰▰▰▰▰▰▰▰▰ |
-| 4–10 Dec | 69 | ▰▰▰▰▰▰▰▰▰▰ |
-
-[Explore daily contributions on GitHub](https://github.com/MoonBorn0#js-contribution-activity)
+[Explore activity on GitHub](https://github.com/MoonBorn0#js-contribution-activity-description)
