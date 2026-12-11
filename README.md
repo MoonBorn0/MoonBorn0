@@ -1,7 +1,7 @@
 ![Rotating ASCII moon and cycling project terminal](https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/1f888f1/profile-scan.svg)
 
 **Latest commits**  
-[![DevSnippetManager last commit](https://img.shields.io/github/last-commit/MoonBorn0/DevSnippetManager?label=DevSnippetManager&color=278567)](https://github.com/MoonBorn0/DevSnippetManager/commits) [![LojistikDepo last commit](https://img.shields.io/github/last-commit/MoonBorn0/LojistikDepo?label=LojistikDepo&color=278567)](https://github.com/MoonBorn0/LojistikDepo/commits) [![LearnWordGame last commit](https://img.shields.io/github/last-commit/MoonBorn0/LearnWordGame?label=LearnWordGame&color=278567)](https://github.com/MoonBorn0/LearnWordGame/commits)projects](https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/profile-scan.svg)
+[![DevSnippetManager last commit](https://img.shields.io/github/last-commit/MoonBorn0/DevSnippetManager?label=DevSnippetManager&color=278567)](https://github.com/MoonBorn0/DevSnippetManager/commits) [![LojistikDepo last commit](https://img.shields.io/github/last-commit/MoonBorn0/LojistikDepo?label=LojistikDepo&color=278567)](https://github.com/MoonBorn0/LojistikDepo/commits) [![LearnWordGame last commit](https://img.shields.io/github/last-commit/MoonBorn0/LearnWordGame?label=LearnWordGame&color=278567)](https://github.com/MoonBorn0/LearnWordGame/commits)
 
 Merhaba! I build tools for the moments that interrupt a developer’s day. DevVault started with a familiar question: *which project had that snippet?* Now I can find it from any Windows app with <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd>.
 
