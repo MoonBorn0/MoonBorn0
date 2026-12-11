@@ -1,33 +1,43 @@
-# Hi, I'm Ahmet Alperen 👋
+# 🌒 MoonBorn0 · Ahmet Alperen Aydoğdu
 
-I build practical software projects across desktop, web, backend, and computer vision. I enjoy turning real problems into usable tools, then improving them through testing, measurement, and clear documentation.
+Merhaba! I build tools for the moments that interrupt a developer’s day. DevVault started with a familiar question: *which project had that snippet?* Now I can find it from any Windows app with <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd>.
 
-## Featured projects
+## 🔭 Under the hood · LojistikDepo
 
-### [DevSnippetManager](https://github.com/MoonBorn0/DevSnippetManager)
-A Windows code snippet manager built with C#, WPF, and SQLite. It includes a Monaco-based editor, global quick search, project code extraction, version history, and JSON backup and import flows.
+**Why did a vehicle list weigh 14 MB?** Each vehicle carried its delivery history and route coordinates into the response. The list now returns active deliveries, and the map fetches routes separately.
 
-### [LojistikDepo](https://github.com/MoonBorn0/LojistikDepo)
-A logistics and warehouse application. The repository documents measured performance work, including smaller API responses, faster endpoints, reduced database writes, and lazy-loaded pages.
+| Vehicle list | Before | After |
+| :--- | ---: | ---: |
+| Response size | 14.21 MB | **33 KB** |
+| Response time | 447 ms | **19 ms** |
 
-### [LearnWordGame](https://github.com/MoonBorn0/LearnWordGame)
-A vocabulary learning project based on spaced repetition, with an ASP.NET Core backend and an Expo/React Native client.
+Measured against the same database before and after the change. [Read the performance notes ↗](https://github.com/MoonBorn0/LojistikDepo/blob/main/PERFORMANS.md)
 
-### [Image Verification and Age Estimation](https://github.com/MoonBorn0/proje-ii)
-A Python and Streamlit project that combines image checks and analysis modules behind a shared result interface. Model files are kept outside the repository; see the README for setup details.
+## 🌓 Explore the projects
 
-## Technologies
+<details open>
+<summary><b>⌨️ DevVault</b> · Find a snippet without leaving your editor</summary>
 
-**Languages:** C#, Python, TypeScript, JavaScript  
-**Tools and frameworks:** .NET, WPF, React, Next.js, Node.js, SQLite, Docker, pytest, Vitest, Playwright
+Search by a fragment of code, press Enter to copy it, or open its history to see exactly which lines changed. Snippets live in a local SQLite database.
 
-## How I work
+[C# · WPF · SQLite → DevSnippetManager](https://github.com/MoonBorn0/DevSnippetManager)
 
-- Design for clear setup and practical use.
-- Add tests around important behavior and failure cases.
-- Measure performance changes and document how they were measured.
-- Keep local data and privacy in mind when building developer tools.
+</details>
 
-## Contact
+<details>
+<summary><b>🧠 LearnWordGame</b> · When should a word come back?</summary>
 
-The best way to reach me is through [GitHub](https://github.com/MoonBorn0).
+A vocabulary game organized around six successful recalls at spaced intervals. An Expo mobile client connects the practice screens to an ASP.NET Core API.
+
+[Explore the learning flow → LearnWordGame](https://github.com/MoonBorn0/LearnWordGame)
+
+</details>
+
+<details>
+<summary><b>🔎 Image verification</b> · Inspect one photo six ways</summary>
+
+Our team project brings format checks, forgery signals, person counts and age estimates into one Streamlit view. Each module returns the same result type. Once the models are downloaded, the analyses can run offline.
+
+[Explore the Python modules → proje-ii](https://github.com/MoonBorn0/proje-ii)
+
+</details>
