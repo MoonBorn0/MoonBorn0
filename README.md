@@ -1,4 +1,4 @@
-# 🌒 MoonBorn0 · Ahmet Alperen Aydoğdu
+![MoonBorn0 profile scan — Ahmet Alperen Aydoğdu, developer of desktop tools, APIs and computer vision projects](https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/profile-scan.svg)
 
 Merhaba! I build tools for the moments that interrupt a developer’s day. DevVault started with a familiar question: *which project had that snippet?* Now I can find it from any Windows app with <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd>.
 
