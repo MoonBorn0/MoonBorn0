@@ -50,7 +50,7 @@ Our team project brings format checks, forgery signals, person counts and age es
 
 Click a column to drop a moon. It opens an issue — press **Submit new issue** and the board updates in about a minute.
 
-**Turn:** 🌕 Full Moon · **Last move:** None yet
+**Turn:** 🌑 New Moon · **Last move:** @MoonBorn0 dropped in column 4
 
 | [1](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C1&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) | [2](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C2&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) | [3](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C3&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) | [4](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C4&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) | [5](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C5&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) | [6](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C6&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) | [7](https://github.com/MoonBorn0/MoonBorn0/issues/new?title=four%7Cdrop%7C7&body=Just+press+Submit+new+issue+%E2%80%94+you+don%27t+need+to+write+anything.) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -59,7 +59,7 @@ Click a column to drop a moon. It opens an issue — press **Submit new issue** 
 | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
 | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
 | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
-| ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
+| ⚫ | ⚫ | ⚫ | 🌕 | ⚫ | ⚫ | ⚫ |
 
 **Totals:** 🌕 Full Moon 0 · 🌑 New Moon 0 · 🤝 Draws 0
 
@@ -68,7 +68,7 @@ Click a column to drop a moon. It opens an issue — press **Submit new issue** 
 
 **Most moves (top 5)**
 
-No moves recorded yet.
+1. [@MoonBorn0](https://github.com/MoonBorn0) — 1 move
 
 **Recent games (last 5)**
 
