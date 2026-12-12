@@ -132,9 +132,6 @@ Be the first to sign!
 
 *Updated automatically every 6 hours.*
 
-- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Drone teslimatları kutusu açılışta son teslimatları gösteriyor · 2026-12-11
-- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Arayüz operasyon merkezi tasarımına geçirildi · 2026-12-10
-- 🔨 Pushed to [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) — Görev panosu ekran görüntüsü 30 · 2026-12-08
-- 🔨 Pushed to [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) — STD: gerçek sonuçlar, yeni test durumları US5, US6, arayüz ve 46 whit… · 2026-12-07
-- 🎉 Merged PR in [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) · 2026-12-08
+- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Dorse yerleştirme algoritması geliştirildi · 2026-12-10
+- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Günlük operasyon raporu sayfası · 2026-12-11
 <!-- ACTIVITY:END -->
