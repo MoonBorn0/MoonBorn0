@@ -132,6 +132,6 @@ Be the first to sign!
 
 *Updated automatically every 6 hours.*
 
+- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Kamyon filosu 4'ten 14'e: her depoda 2 kamyon · 2026-12-11
 - 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Dorse yükleri ve drone operasyonu sayfaları eklendi · 2026-12-10
-- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Günlük operasyon raporu sayfası · 2026-12-11
 <!-- ACTIVITY:END -->
