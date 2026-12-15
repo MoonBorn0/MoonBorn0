@@ -132,6 +132,7 @@ Be the first to sign!
 
 *Updated automatically every 6 hours.*
 
+- 🎉 Merged PR in [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) · 2026-12-15
 - 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Kamyon filosu 4'ten 14'e: her depoda 2 kamyon · 2026-12-11
 - 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Dorse yükleri ve drone operasyonu sayfaları eklendi · 2026-12-10
 <!-- ACTIVITY:END -->
