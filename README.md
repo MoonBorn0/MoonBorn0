@@ -132,8 +132,6 @@ Be the first to sign!
 
 *Updated automatically every 6 hours.*
 
-- 🔨 Pushed to [MoonBorn0/LearnWordGame](https://github.com/MoonBorn0/LearnWordGame) — feat: add optional D1 device pairing and manual progress sync · 2026-12-18
-- 🔨 Pushed to [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) — Teslim tarihi 24 Aralık olarak güncellendi 33 · 2026-12-16
-- 🎉 Merged PR in [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) · 2026-12-16
-- 🎉 Merged PR in [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) · 2026-12-15
+- 🎉 Merged PR in [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) · 2026-12-21
+- 🔨 Pushed to [MoonBorn0/LearnWordGame](https://github.com/MoonBorn0/LearnWordGame) — feat: replace interview questions with bilingual software vocabulary… · 2026-12-18
 <!-- ACTIVITY:END -->
