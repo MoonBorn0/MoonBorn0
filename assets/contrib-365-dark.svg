@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">MoonBorn0 contributions, last 365 days: 261 contributions on 33 active days</title>
-  <desc id="card-desc">MoonBorn0 GitHub contributions from 2025-12-21 to 2026-12-20: 261 total contributions across 33 of 365 days (daily average 0.7), current streak 0 days, longest streak 3 days, best day 54 on Dec 07.</desc>
+  <desc id="card-desc">MoonBorn0 GitHub contributions from 2025-12-22 to 2026-12-21: 261 total contributions across 33 of 365 days (daily average 0.7), current streak 0 days, longest streak 3 days, best day 54 on Dec 07.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     @keyframes fade-up {
@@ -27,7 +27,7 @@
   <rect x="0.5" y="0.5" width="839" height="299" rx="14" ry="14" fill="#081817" stroke="#28423c" stroke-width="1" />
   <g class="header">
     <text x="24" y="38" font-size="18" font-weight="700" fill="#d5f5e6">Last 365 days</text>
-    <text x="816" y="37" text-anchor="end" font-size="12" fill="#a8bbad">Updated 2026-12-20</text>
+    <text x="816" y="37" text-anchor="end" font-size="12" fill="#a8bbad">Updated 2026-12-21</text>
   </g>
   <g class="stats">
     <rect x="24" y="54" width="189" height="62" rx="10" ry="10" fill="#173530" stroke="#28423c" stroke-width="1" />
@@ -67,7 +67,6 @@
       <text x="735.5" y="156" text-anchor="start" font-size="10" fill="#a8bbad">Dec</text>
     </g>
     <g class="heatmap-cells">
-      <rect class="cell" data-date="2025-12-21" data-count="0" data-level="0" x="74.0" y="163.0" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 0.000s" />
       <rect class="cell" data-date="2025-12-22" data-count="0" data-level="0" x="74.0" y="176.5" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 0.000s" />
       <rect class="cell" data-date="2025-12-23" data-count="0" data-level="0" x="74.0" y="190.0" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 0.000s" />
       <rect class="cell" data-date="2025-12-24" data-count="0" data-level="0" x="74.0" y="203.5" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 0.000s" />
@@ -432,6 +431,7 @@
       <rect class="cell" data-date="2026-12-18" data-count="0" data-level="0" x="762.5" y="230.5" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 1.030s" />
       <rect class="cell" data-date="2026-12-19" data-count="0" data-level="0" x="762.5" y="244.0" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 1.030s" />
       <rect class="cell" data-date="2026-12-20" data-count="0" data-level="0" x="776.0" y="163.0" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 1.050s" />
+      <rect class="cell" data-date="2026-12-21" data-count="0" data-level="0" x="776.0" y="176.5" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 1.050s" />
     </g>
     <text x="747.0" y="142" text-anchor="middle" class="best-label" font-size="10" font-weight="600" fill="#d5f5e6">54 · Dec 07</text>
     <g class="legend">
