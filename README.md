@@ -132,6 +132,6 @@ Be the first to sign!
 
 *Updated automatically every 6 hours.*
 
+- 🔨 Pushed to [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) — Görev panosu görüntüsünü görev dağılımıyla yenile 47 · 2026-12-23
 - 🎉 Merged PR in [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) · 2026-12-23
-- 🔨 Pushed to [MoonBorn0/GlassIsland](https://github.com/MoonBorn0/GlassIsland) — Merge island features, new dock, quick settings and Start panel fix i… · 2026-12-22
 <!-- ACTIVITY:END -->
