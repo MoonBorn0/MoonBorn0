@@ -132,7 +132,6 @@ Be the first to sign!
 
 *Updated automatically every 6 hours.*
 
+- 🔨 Pushed to [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) — STD'yi yeni arayüze göre güncelle, VeriLens logosunu göster 44 · 2026-12-23
 - 🔨 Pushed to [MoonBorn0/GlassIsland](https://github.com/MoonBorn0/GlassIsland) — Show markdown to-dos as sticky notes and make the edge handle larger · 2026-12-23
-- 🔨 Pushed to [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) — STD, SonarQube ve pano görüntüsünü son kodla güncelle 56 · 2026-12-23
-- 🎉 Merged PR in [MoonBorn0/proje-ii](https://github.com/MoonBorn0/proje-ii) · 2026-12-23
 <!-- ACTIVITY:END -->
