@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="card-title card-desc">
-  <title id="card-title">MoonBorn0 contributions, last 90 days: 356 contributions on 22 active days</title>
-  <desc id="card-desc">MoonBorn0 GitHub contributions from 2026-09-26 to 2026-12-24: 356 total contributions across 22 of 90 days (daily average 4.0), current streak 4 days, longest streak 5 days, best day 67 on Dec 22.</desc>
+  <title id="card-title">MoonBorn0 contributions, last 90 days: 361 contributions on 22 active days</title>
+  <desc id="card-desc">MoonBorn0 GitHub contributions from 2026-09-26 to 2026-12-24: 361 total contributions across 22 of 90 days (daily average 4.0), current streak 4 days, longest streak 5 days, best day 67 on Dec 22.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     @keyframes fade-up {
@@ -32,8 +32,8 @@
   <g class="stats">
     <rect x="24" y="54" width="189" height="62" rx="10" ry="10" fill="#173530" stroke="#28423c" stroke-width="1" />
     <text x="38" y="74" font-size="11" font-weight="600" fill="#a8bbad">Contributions</text>
-    <text x="199" y="74" text-anchor="end" class="stat-val" font-size="11" font-weight="600" fill="#79c889" style="animation-delay: 0.05s">▲ 535.7%</text>
-    <text x="38" y="102" class="stat-val" font-size="19" font-weight="700" fill="#d5f5e6" style="animation-delay: 0.05s">356</text>
+    <text x="199" y="74" text-anchor="end" class="stat-val" font-size="11" font-weight="600" fill="#79c889" style="animation-delay: 0.05s">▲ 544.6%</text>
+    <text x="38" y="102" class="stat-val" font-size="19" font-weight="700" fill="#d5f5e6" style="animation-delay: 0.05s">361</text>
     <text x="199" y="101" text-anchor="end" class="stat-val" font-size="11" fill="#a8bbad" style="animation-delay: 0.05s">4.0/day</text>
     <rect x="225" y="54" width="189" height="62" rx="10" ry="10" fill="#173530" stroke="#28423c" stroke-width="1" />
     <text x="239" y="74" font-size="11" font-weight="600" fill="#a8bbad">Active days</text>
@@ -131,7 +131,7 @@
       <rect class="bar" data-date="2026-12-12" data-count="3" x="689.81" y="251.43" width="6.38" height="4.57" rx="1.60" ry="1.60" fill="#32674f" style="animation-delay: 0.779s" />
       <rect class="bar bar-zero" data-date="2026-12-13" data-count="0" x="698.21" y="254.00" width="6.38" height="2.00" rx="1.60" ry="1.60" fill="#28423c" opacity="0.7" style="animation-delay: 0.789s" />
       <rect class="bar bar-zero" data-date="2026-12-14" data-count="0" x="706.61" y="254.00" width="6.38" height="2.00" rx="1.60" ry="1.60" fill="#28423c" opacity="0.7" style="animation-delay: 0.799s" />
-      <rect class="bar" data-date="2026-12-15" data-count="4" x="715.01" y="249.91" width="6.38" height="6.09" rx="1.60" ry="1.60" fill="#4c966a" style="animation-delay: 0.809s" />
+      <rect class="bar" data-date="2026-12-15" data-count="4" x="715.01" y="249.91" width="6.38" height="6.09" rx="1.60" ry="1.60" fill="#32674f" style="animation-delay: 0.809s" />
       <rect class="bar" data-date="2026-12-16" data-count="2" x="723.41" y="252.00" width="6.38" height="4.00" rx="1.60" ry="1.60" fill="#32674f" style="animation-delay: 0.819s" />
       <rect class="bar" data-date="2026-12-17" data-count="6" x="731.81" y="246.87" width="6.38" height="9.13" rx="1.60" ry="1.60" fill="#4c966a" style="animation-delay: 0.829s" />
       <rect class="bar" data-date="2026-12-18" data-count="29" x="740.21" y="211.85" width="6.38" height="44.15" rx="1.60" ry="1.60" fill="#9be6b7" style="animation-delay: 0.839s" />
@@ -140,7 +140,7 @@
       <rect class="bar" data-date="2026-12-21" data-count="14" x="765.41" y="234.69" width="6.38" height="21.31" rx="1.60" ry="1.60" fill="#79c889" style="animation-delay: 0.870s" />
       <rect class="bar best-bar" data-date="2026-12-22" data-count="67" x="773.81" y="154.00" width="6.38" height="102.00" rx="1.60" ry="1.60" fill="#9be6b7" stroke="#d5f5e6" stroke-width="1.5" style="animation-delay: 0.880s" />
       <rect class="bar" data-date="2026-12-23" data-count="39" x="782.21" y="196.63" width="6.38" height="59.37" rx="1.60" ry="1.60" fill="#9be6b7" style="animation-delay: 0.890s" />
-      <rect class="bar" data-date="2026-12-24" data-count="1" x="790.61" y="252.00" width="6.38" height="4.00" rx="1.60" ry="1.60" fill="#32674f" style="animation-delay: 0.900s" />
+      <rect class="bar" data-date="2026-12-24" data-count="6" x="790.61" y="246.87" width="6.38" height="9.13" rx="1.60" ry="1.60" fill="#4c966a" style="animation-delay: 0.900s" />
     </g>
     <text x="758.0" y="148.0" text-anchor="middle" class="best-label" font-size="10" font-weight="600" fill="#d5f5e6">67 · Dec 22</text>
     <g class="axis-labels">
