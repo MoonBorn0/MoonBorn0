@@ -132,6 +132,7 @@ Be the first to sign!
 
 *Updated automatically every 6 hours.*
 
+- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Drone, günlük rapor ve planlama sayfaları yeni tasarımda · 2026-12-25
 - 🔨 Pushed to [MoonBorn0/GlassIsland](https://github.com/MoonBorn0/GlassIsland) — Kapalı adada adım metni daha uzun · 2026-12-25
 - 🔨 Pushed to [MoonBorn0/GlassIsland](https://github.com/MoonBorn0/GlassIsland) — Civciv akıcı ve sakin uçar; sürekli dönen animasyonlar daha az işlemc… · 2026-12-24
 - 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — API testleri boş veritabanında da geçer; AI servisinin sağlık kontrol… · 2026-12-24
