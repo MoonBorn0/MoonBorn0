@@ -132,8 +132,8 @@ Be the first to sign!
 
 *Updated automatically every 6 hours.*
 
-- 🔨 Pushed to [MoonBorn0/GlassIsland](https://github.com/MoonBorn0/GlassIsland) — Ada token ekranıyla açılır; civciv kapalı adada arada gezinir · 2026-12-25
-- 🔨 Pushed to [MoonBorn0/maden-ve-zindan](https://github.com/MoonBorn0/maden-ve-zindan) — Dokuz guclendirme · 2026-12-25
+- 🔨 Pushed to [MoonBorn0/maden-ve-zindan](https://github.com/MoonBorn0/maden-ve-zindan) — Camlik ve Bugdayli · 2026-12-25
+- 🔨 Pushed to [MoonBorn0/GlassIsland](https://github.com/MoonBorn0/GlassIsland) — Adada gösterilen bildirimlerin Windows kutusu kapanır · 2026-12-25
 - 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Örnek ürünlere gerçekçi satış fiyatları · 2026-12-25
 - 🔨 Pushed to [MoonBorn0/GlassIsland](https://github.com/MoonBorn0/GlassIsland) — Civciv akıcı ve sakin uçar; sürekli dönen animasyonlar daha az işlemc… · 2026-12-24
 - 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — API testleri boş veritabanında da geçer; AI servisinin sağlık kontrol… · 2026-12-24
