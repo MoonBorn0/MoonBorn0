@@ -132,10 +132,10 @@ Be the first to sign!
 
 *Updated automatically every 6 hours.*
 
+- 🔨 Pushed to [MoonBorn0/maden-ve-zindan](https://github.com/MoonBorn0/maden-ve-zindan) — Koy sekmesi, usta cuceler, atolye, hayvanlar, kervan, yetenekler, zin… · 2026-12-26
 - 🎉 Merged PR in [furkankorkmaz35/medicore-hastane-vtys](https://github.com/furkankorkmaz35/medicore-hastane-vtys) · 2026-12-27
 - 🔨 Pushed to [MoonBorn0/GlassIsland](https://github.com/MoonBorn0/GlassIsland) — Ada kalan limitlerle açılır · 2026-12-26
 - 🔨 Pushed to [MoonBorn0/maden-ve-zindan](https://github.com/MoonBorn0/maden-ve-zindan) — Gelistirilebilen koy · 2026-12-25
-- 🔨 Pushed to [MoonBorn0/maden-ve-zindan](https://github.com/MoonBorn0/maden-ve-zindan) — 20 yer, kaleler, asker turleri, kahraman, olaylar, muzik ve internets… · 2026-12-26
 - 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Genel bakışta günlük sevkiyat etiketi harita ve kartların altında · 2026-12-25
 - 🔨 Pushed to [MoonBorn0/GlassIsland](https://github.com/MoonBorn0/GlassIsland) — Adada gösterilen bildirimlerin Windows kutusu kapanır · 2026-12-25
 <!-- ACTIVITY:END -->
