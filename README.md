@@ -132,10 +132,10 @@ Be the first to sign!
 
 *Updated automatically every 6 hours.*
 
+- 🔨 Pushed to [MoonBorn0/GlassIsland](https://github.com/MoonBorn0/GlassIsland) — Windows'un ses hizmeti takılınca ada ve dock donmaz · 2026-12-30
 - 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Eskisehir OSB haritasi; Yildirim, Gorukle ve Sumqayit Sanayi gercek a… · 2026-12-29
 - 🔨 Pushed to [MoonBorn0/LearnWordGame](https://github.com/MoonBorn0/LearnWordGame) — fix: disable model thinking so the AI teacher returns answers · 2026-12-29
 - 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Sekiz ekran yenilendi: sipariş ve tedarik, araç takibi, müşteri sayfa… · 2026-12-28
 - 🔀 Opened PR in [MoonBorn0/LearnWordGame](https://github.com/MoonBorn0/LearnWordGame) · 2026-12-29
 - 🔨 Pushed to [MoonBorn0/maden-ve-zindan](https://github.com/MoonBorn0/maden-ve-zindan) — Esya yapimi: malzemeler, 30 tarif ve cekic oyunu · 2026-12-27
-- 🔨 Pushed to [MoonBorn0/GlassIsland](https://github.com/MoonBorn0/GlassIsland) — Limit tahmini, ders ve sınav geri sayımı, düşük pil uyarısı · 2026-12-27
 <!-- ACTIVITY:END -->
