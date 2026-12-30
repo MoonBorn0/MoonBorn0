@@ -132,10 +132,10 @@ Be the first to sign!
 
 *Updated automatically every 6 hours.*
 
+- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Tamamlanan drone isinin devam notu kaldirildi · 2026-12-29
+- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Sekiz ekran yenilendi: sipariş ve tedarik, araç takibi, müşteri sayfa… · 2026-12-28
 - 🔨 Pushed to [MoonBorn0/LearnWordGame](https://github.com/MoonBorn0/LearnWordGame) — feat: expand professional vocabulary to 264 terms in 22 topics · 2026-12-29
-- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Canlı drone telemetrisi, dönen sayılar, yaprak saat ve haritada araç… · 2026-12-28
 - 🔀 Opened PR in [MoonBorn0/LearnWordGame](https://github.com/MoonBorn0/LearnWordGame) · 2026-12-29
 - 🔨 Pushed to [MoonBorn0/maden-ve-zindan](https://github.com/MoonBorn0/maden-ve-zindan) — Esya yapimi: malzemeler, 30 tarif ve cekic oyunu · 2026-12-27
 - 🔨 Pushed to [MoonBorn0/GlassIsland](https://github.com/MoonBorn0/GlassIsland) — Limit tahmini, ders ve sınav geri sayımı, düşük pil uyarısı · 2026-12-27
-- 🔨 Pushed to [MoonBorn0/LojistikDepo](https://github.com/MoonBorn0/LojistikDepo) — Ekranda gösterilmeyen, uydurma verili YZ tahmin yazılarını kaldır · 2026-12-27
 <!-- ACTIVITY:END -->
