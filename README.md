@@ -61,10 +61,10 @@ Measured against the same database before and after the change. [Read the perfor
 ## 🌓 Explore the projects
 
 <p align="center">
-  <a href="https://github.com/MoonBorn0/GlassIsland"><img src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/cards/glassisland.svg" width="49%" alt="GlassIsland: a Dynamic Island for Windows 11 that grows into a music player" /></a>
-  <a href="https://github.com/MoonBorn0/DevSnippetManager"><img src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/cards/devvault.svg" width="49%" alt="DevVault: typing a query finds a snippet and copies it" /></a>
-  <a href="https://github.com/MoonBorn0/LojistikDepo"><img src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/cards/lojistikdepo.svg" width="49%" alt="LojistikDepo: live fleet map, vehicle list cut from 14.21 MB to 33 KB" /></a>
-  <a href="https://github.com/MoonBorn0/LearnWordGame"><img src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/cards/learnwordgame.svg" width="49%" alt="LearnWordGame: a word is learned after six spaced recalls" /></a>
+  <a href="https://github.com/MoonBorn0/GlassIsland"><img src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/cards/glassisland.svg" width="410" alt="GlassIsland: a Dynamic Island for Windows 11 that grows into a music player" /></a>
+  <a href="https://github.com/MoonBorn0/DevSnippetManager"><img src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/cards/devvault.svg" width="410" alt="DevVault: typing a query finds a snippet and copies it" /></a>
+  <a href="https://github.com/MoonBorn0/LojistikDepo"><img src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/cards/lojistikdepo.svg" width="410" alt="LojistikDepo: live fleet map, vehicle list cut from 14.21 MB to 33 KB" /></a>
+  <a href="https://github.com/MoonBorn0/LearnWordGame"><img src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/cards/learnwordgame.svg" width="410" alt="LearnWordGame: a word is learned after six spaced recalls" /></a>
 </p>
 
 <details>
