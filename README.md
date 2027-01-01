@@ -60,23 +60,12 @@ Measured against the same database before and after the change. [Read the perfor
 
 ## 🌓 Explore the projects
 
-<details open>
-<summary><b>⌨️ DevVault</b> · Find a snippet without leaving your editor</summary>
-
-Search by a fragment of code, press Enter to copy it, or open its history to see exactly which lines changed. Snippets live in a local SQLite database.
-
-[C# · WPF · SQLite → DevSnippetManager](https://github.com/MoonBorn0/DevSnippetManager)
-
-</details>
-
-<details>
-<summary><b>🧠 LearnWordGame</b> · When should a word come back?</summary>
-
-A vocabulary game organized around six successful recalls at spaced intervals. An Expo mobile client connects the practice screens to an ASP.NET Core API.
-
-[Explore the learning flow → LearnWordGame](https://github.com/MoonBorn0/LearnWordGame)
-
-</details>
+<p align="center">
+  <a href="https://github.com/MoonBorn0/GlassIsland"><img src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/cards/glassisland.svg" width="49%" alt="GlassIsland: a Dynamic Island for Windows 11 that grows into a music player" /></a>
+  <a href="https://github.com/MoonBorn0/DevSnippetManager"><img src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/cards/devvault.svg" width="49%" alt="DevVault: typing a query finds a snippet and copies it" /></a>
+  <a href="https://github.com/MoonBorn0/LojistikDepo"><img src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/cards/lojistikdepo.svg" width="49%" alt="LojistikDepo: live fleet map, vehicle list cut from 14.21 MB to 33 KB" /></a>
+  <a href="https://github.com/MoonBorn0/LearnWordGame"><img src="https://raw.githubusercontent.com/MoonBorn0/MoonBorn0/main/assets/cards/learnwordgame.svg" width="49%" alt="LearnWordGame: a word is learned after six spaced recalls" /></a>
+</p>
 
 <details>
 <summary><b>🔎 Image verification</b> · Inspect one photo six ways</summary>

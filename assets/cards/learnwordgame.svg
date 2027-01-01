@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="280" viewBox="0 0 420 280" role="img" aria-labelledby="lw-title lw-desc">
+  <title id="lw-title">LearnWordGame — Learned after six spaced recalls</title>
+  <desc id="lw-desc">Animated preview of LearnWordGame showing a flash card flipping from moon to ay while six moons fill through lunar phases at increasing spaced intervals until learned appears.</desc>
+  <defs>
+    <clipPath id="lw-m-clip">
+      <circle cx="0" cy="0" r="11"/>
+    </clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; }
+    .lw-front {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      opacity: 0;
+      animation: lw-flip-front 8s ease-in-out infinite;
+    }
+    .lw-back {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      opacity: 1;
+      animation: lw-flip-back 8s ease-in-out infinite;
+    }
+    .lw-learned {
+      opacity: 1;
+      animation: lw-badge 8s ease-in-out infinite;
+    }
+    .lw-s1 { transform: translateX(-24px); animation: lw-p1 8s ease-in-out infinite; }
+    .lw-s2 { transform: translateX(-24px); animation: lw-p2 8s ease-in-out infinite; }
+    .lw-s3 { transform: translateX(-24px); animation: lw-p3 8s ease-in-out infinite; }
+    .lw-s4 { transform: translateX(-24px); animation: lw-p4 8s ease-in-out infinite; }
+    .lw-s5 { transform: translateX(-24px); animation: lw-p5 8s ease-in-out infinite; }
+    .lw-s6 { transform: translateX(-24px); animation: lw-p6 8s ease-in-out infinite; }
+
+    @keyframes lw-flip-front {
+      0%, 12% { opacity: 1; transform: scaleX(1); }
+      17% { opacity: 1; transform: scaleX(0); }
+      18%, 88% { opacity: 0; transform: scaleX(0); }
+      90% { opacity: 1; transform: scaleX(0); }
+      95%, 100% { opacity: 1; transform: scaleX(1); }
+    }
+    @keyframes lw-flip-back {
+      0%, 17% { opacity: 0; transform: scaleX(0); }
+      18% { opacity: 1; transform: scaleX(0); }
+      22%, 85% { opacity: 1; transform: scaleX(1); }
+      89% { opacity: 1; transform: scaleX(0); }
+      90%, 100% { opacity: 0; transform: scaleX(0); }
+    }
+    @keyframes lw-badge {
+      0%, 74% { opacity: 0; transform: translateY(4px); }
+      78%, 87% { opacity: 1; transform: translateY(0px); }
+      92%, 100% { opacity: 0; transform: translateY(4px); }
+    }
+    @keyframes lw-p1 {
+      0%, 22% { transform: translateX(0px); }
+      26%, 88% { transform: translateX(-24px); }
+      94%, 100% { transform: translateX(0px); }
+    }
+    @keyframes lw-p2 {
+      0%, 26% { transform: translateX(0px); }
+      30%, 88% { transform: translateX(-24px); }
+      94%, 100% { transform: translateX(0px); }
+    }
+    @keyframes lw-p3 {
+      0%, 32% { transform: translateX(0px); }
+      36%, 88% { transform: translateX(-24px); }
+      94%, 100% { transform: translateX(0px); }
+    }
+    @keyframes lw-p4 {
+      0%, 41% { transform: translateX(0px); }
+      45%, 88% { transform: translateX(-24px); }
+      94%, 100% { transform: translateX(0px); }
+    }
+    @keyframes lw-p5 {
+      0%, 54% { transform: translateX(0px); }
+      58%, 88% { transform: translateX(-24px); }
+      94%, 100% { transform: translateX(0px); }
+    }
+    @keyframes lw-p6 {
+      0%, 72% { transform: translateX(0px); }
+      76%, 88% { transform: translateX(-24px); }
+      94%, 100% { transform: translateX(0px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <!-- Card frame -->
+  <rect width="420" height="280" rx="14" fill="#071d20"/>
+  <text x="20" y="27" font-size="14" fill="#76e4bf">●  LearnWordGame</text>
+  <path d="M20 42H400M20 236H400" stroke="#36645d" stroke-width="1"/>
+  <text x="20" y="260" font-size="13" fill="#accec5">Learned after six spaced recalls</text>
+
+  <!-- Flash card front (moon) -->
+  <g class="lw-front">
+    <rect x="120" y="62" width="180" height="100" rx="10" fill="#0c2a2e" stroke="#36645d" stroke-width="1"/>
+    <text x="210" y="122" font-size="30" fill="#e5fff5" text-anchor="middle">moon</text>
+  </g>
+
+  <!-- Flash card back (ay) -->
+  <g class="lw-back">
+    <rect x="120" y="62" width="180" height="100" rx="10" fill="#0c2a2e" stroke="#76e4bf" stroke-width="1"/>
+    <text x="210" y="122" font-size="30" fill="#76e4bf" text-anchor="middle">ay</text>
+  </g>
+
+  <!-- Learned indicator next to card -->
+  <text class="lw-learned" x="314" y="117" font-size="14" fill="#e8b64c">learned</text>
+
+  <!-- Six spaced recall moons (r 11, y 196) -->
+  <g transform="translate(100, 196)">
+    <g clip-path="url(#lw-m-clip)">
+      <circle cx="0" cy="0" r="11" fill="#76e4bf"/>
+      <circle class="lw-s1" cx="0" cy="0" r="11.5" fill="#0c2a2e"/>
+    </g>
+    <circle cx="0" cy="0" r="11" fill="none" stroke="#36645d" stroke-width="1"/>
+  </g>
+  <g transform="translate(144, 196)">
+    <g clip-path="url(#lw-m-clip)">
+      <circle cx="0" cy="0" r="11" fill="#76e4bf"/>
+      <circle class="lw-s2" cx="0" cy="0" r="11.5" fill="#0c2a2e"/>
+    </g>
+    <circle cx="0" cy="0" r="11" fill="none" stroke="#36645d" stroke-width="1"/>
+  </g>
+  <g transform="translate(188, 196)">
+    <g clip-path="url(#lw-m-clip)">
+      <circle cx="0" cy="0" r="11" fill="#76e4bf"/>
+      <circle class="lw-s3" cx="0" cy="0" r="11.5" fill="#0c2a2e"/>
+    </g>
+    <circle cx="0" cy="0" r="11" fill="none" stroke="#36645d" stroke-width="1"/>
+  </g>
+  <g transform="translate(232, 196)">
+    <g clip-path="url(#lw-m-clip)">
+      <circle cx="0" cy="0" r="11" fill="#76e4bf"/>
+      <circle class="lw-s4" cx="0" cy="0" r="11.5" fill="#0c2a2e"/>
+    </g>
+    <circle cx="0" cy="0" r="11" fill="none" stroke="#36645d" stroke-width="1"/>
+  </g>
+  <g transform="translate(276, 196)">
+    <g clip-path="url(#lw-m-clip)">
+      <circle cx="0" cy="0" r="11" fill="#76e4bf"/>
+      <circle class="lw-s5" cx="0" cy="0" r="11.5" fill="#0c2a2e"/>
+    </g>
+    <circle cx="0" cy="0" r="11" fill="none" stroke="#36645d" stroke-width="1"/>
+  </g>
+  <g transform="translate(320, 196)">
+    <g clip-path="url(#lw-m-clip)">
+      <circle cx="0" cy="0" r="11" fill="#76e4bf"/>
+      <circle class="lw-s6" cx="0" cy="0" r="11.5" fill="#0c2a2e"/>
+    </g>
+    <circle cx="0" cy="0" r="11" fill="none" stroke="#36645d" stroke-width="1"/>
+  </g>
+</svg>

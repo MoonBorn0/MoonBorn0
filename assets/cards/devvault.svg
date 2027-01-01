@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="280" viewBox="0 0 420 280" role="img" aria-labelledby="dv-title dv-desc">
+  <title id="dv-title">DevVault — Find a snippet without leaving your editor</title>
+  <desc id="dv-desc">Animated preview of DevVault showing the Ctrl + Shift + Space shortcut opening a search panel, typing debounce, highlighting matching snippets, and copying the first result.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; }
+    .dv-keys {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      opacity: 0;
+      animation: dv-keys-anim 8s ease-in-out infinite;
+    }
+    .dv-panel {
+      transform-box: fill-box;
+      transform-origin: 50% 0%;
+      opacity: 1;
+      animation: dv-panel-anim 8s ease-in-out infinite;
+    }
+    .dv-c1 { animation: dv-ch1 8s step-end infinite; }
+    .dv-c2 { animation: dv-ch2 8s step-end infinite; }
+    .dv-c3 { animation: dv-ch3 8s step-end infinite; }
+    .dv-c4 { animation: dv-ch4 8s step-end infinite; }
+    .dv-c5 { animation: dv-ch5 8s step-end infinite; }
+    .dv-c6 { animation: dv-ch6 8s step-end infinite; }
+    .dv-c7 { animation: dv-ch7 8s step-end infinite; }
+    .dv-c8 { animation: dv-ch8 8s step-end infinite; }
+    .dv-caret {
+      transform: translateX(72px);
+      animation: dv-caret-move 8s step-end infinite;
+    }
+    .dv-r1 { animation: dv-row1 8s ease-out infinite; }
+    .dv-r2 { animation: dv-row2 8s ease-out infinite; }
+    .dv-r3 { animation: dv-row3 8s ease-out infinite; }
+    .dv-sel { animation: dv-select 8s ease-out infinite; }
+    .dv-copied { animation: dv-copy 8s ease-out infinite; }
+
+    @keyframes dv-keys-anim {
+      0%, 13% { opacity: 1; transform: scale(1); }
+      15% { opacity: 1; transform: scale(0.95); }
+      18%, 95% { opacity: 0; transform: scale(0.95); }
+      98%, 100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes dv-panel-anim {
+      0%, 19% { opacity: 0; transform: scale(0.96); }
+      22%, 91% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.96); }
+    }
+    @keyframes dv-ch1 { 0%, 24% { opacity: 0; } 25%, 94% { opacity: 1; } 95%, 100% { opacity: 0; } }
+    @keyframes dv-ch2 { 0%, 27% { opacity: 0; } 28%, 94% { opacity: 1; } 95%, 100% { opacity: 0; } }
+    @keyframes dv-ch3 { 0%, 30% { opacity: 0; } 31%, 94% { opacity: 1; } 95%, 100% { opacity: 0; } }
+    @keyframes dv-ch4 { 0%, 33% { opacity: 0; } 34%, 94% { opacity: 1; } 95%, 100% { opacity: 0; } }
+    @keyframes dv-ch5 { 0%, 36% { opacity: 0; } 37%, 94% { opacity: 1; } 95%, 100% { opacity: 0; } }
+    @keyframes dv-ch6 { 0%, 39% { opacity: 0; } 40%, 94% { opacity: 1; } 95%, 100% { opacity: 0; } }
+    @keyframes dv-ch7 { 0%, 42% { opacity: 0; } 43%, 94% { opacity: 1; } 95%, 100% { opacity: 0; } }
+    @keyframes dv-ch8 { 0%, 45% { opacity: 0; } 46%, 94% { opacity: 1; } 95%, 100% { opacity: 0; } }
+
+    @keyframes dv-caret-move {
+      0%, 24% { transform: translateX(0px); opacity: 1; }
+      25% { transform: translateX(9px); opacity: 1; }
+      28% { transform: translateX(18px); opacity: 1; }
+      31% { transform: translateX(27px); opacity: 1; }
+      34% { transform: translateX(36px); opacity: 1; }
+      37% { transform: translateX(45px); opacity: 1; }
+      40% { transform: translateX(54px); opacity: 1; }
+      43% { transform: translateX(63px); opacity: 1; }
+      46%, 54% { transform: translateX(72px); opacity: 1; }
+      58% { transform: translateX(72px); opacity: 0; }
+      62% { transform: translateX(72px); opacity: 1; }
+      66% { transform: translateX(72px); opacity: 0; }
+      70%, 94% { transform: translateX(72px); opacity: 1; }
+      95%, 100% { transform: translateX(0px); opacity: 1; }
+    }
+    @keyframes dv-row1 {
+      0%, 47% { opacity: 0; }
+      50%, 92% { opacity: 1; }
+      95%, 100% { opacity: 0; }
+    }
+    @keyframes dv-row2 {
+      0%, 51% { opacity: 0; }
+      54%, 92% { opacity: 1; }
+      95%, 100% { opacity: 0; }
+    }
+    @keyframes dv-row3 {
+      0%, 55% { opacity: 0; }
+      58%, 92% { opacity: 1; }
+      95%, 100% { opacity: 0; }
+    }
+    @keyframes dv-select {
+      0%, 61% { opacity: 0; }
+      64%, 92% { opacity: 1; }
+      95%, 100% { opacity: 0; }
+    }
+    @keyframes dv-copy {
+      0%, 69% { opacity: 0; }
+      72%, 91% { opacity: 1; }
+      95%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <!-- Card frame -->
+  <rect width="420" height="280" rx="14" fill="#071d20"/>
+  <text x="20" y="27" font-size="14" fill="#76e4bf">●  DevVault</text>
+  <path d="M20 42H400M20 236H400" stroke="#36645d" stroke-width="1"/>
+  <text x="20" y="260" font-size="13" fill="#accec5">Find a snippet without leaving your editor</text>
+
+  <!-- Key hint (Ctrl + Shift + Space) -->
+  <g class="dv-keys">
+    <rect x="96" y="126" width="56" height="28" rx="6" fill="#0c2a2e" stroke="#36645d" stroke-width="1"/>
+    <text x="124" y="144" font-size="12" fill="#e5fff5" text-anchor="middle">Ctrl</text>
+    <text x="162" y="144" font-size="12" fill="#accec5" text-anchor="middle">+</text>
+    <rect x="172" y="126" width="64" height="28" rx="6" fill="#0c2a2e" stroke="#36645d" stroke-width="1"/>
+    <text x="204" y="144" font-size="12" fill="#e5fff5" text-anchor="middle">Shift</text>
+    <text x="246" y="144" font-size="12" fill="#accec5" text-anchor="middle">+</text>
+    <rect x="256" y="126" width="68" height="28" rx="6" fill="#0c2a2e" stroke="#36645d" stroke-width="1"/>
+    <text x="290" y="144" font-size="12" fill="#e5fff5" text-anchor="middle">Space</text>
+  </g>
+
+  <!-- Search panel (x 50-370, y 58-222) -->
+  <g class="dv-panel">
+    <rect x="50" y="58" width="320" height="164" rx="10" fill="#0c2a2e" stroke="#36645d" stroke-width="1"/>
+    <path d="M50 96H370" stroke="#36645d" stroke-width="1"/>
+
+    <!-- Search row -->
+    <text x="66" y="82" font-size="14" fill="#76e4bf">&gt;</text>
+    <text class="dv-c1" x="84" y="82" font-size="14" fill="#e5fff5">d</text>
+    <text class="dv-c2" x="93" y="82" font-size="14" fill="#e5fff5">e</text>
+    <text class="dv-c3" x="102" y="82" font-size="14" fill="#e5fff5">b</text>
+    <text class="dv-c4" x="111" y="82" font-size="14" fill="#e5fff5">o</text>
+    <text class="dv-c5" x="120" y="82" font-size="14" fill="#e5fff5">u</text>
+    <text class="dv-c6" x="129" y="82" font-size="14" fill="#e5fff5">n</text>
+    <text class="dv-c7" x="138" y="82" font-size="14" fill="#e5fff5">c</text>
+    <text class="dv-c8" x="147" y="82" font-size="14" fill="#e5fff5">e</text>
+    <g transform="translate(84, 69)">
+      <rect class="dv-caret" x="0" y="0" width="2" height="16" fill="#76e4bf"/>
+    </g>
+
+    <!-- Selection band on first row -->
+    <rect class="dv-sel" x="58" y="104" width="304" height="32" rx="6" fill="#071d20" stroke="#76e4bf" stroke-width="1"/>
+
+    <!-- Result rows -->
+    <text class="dv-r1" x="70" y="124" font-size="13" fill="#e5fff5"><tspan fill="#76e4bf">debounce</tspan>.ts</text>
+    <text class="dv-copied" x="352" y="124" font-size="12" fill="#e8b64c" text-anchor="end">copied</text>
+    <text class="dv-r2" x="70" y="164" font-size="13" fill="#accec5"><tspan fill="#76e4bf">debounce</tspan> hook</text>
+    <text class="dv-r3" x="70" y="202" font-size="13" fill="#accec5">use<tspan fill="#76e4bf">Debounce</tspan>dValue</text>
+  </g>
+</svg>
