@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="card-title card-desc">
-  <title id="card-title">MoonBorn0 contributions, last 365 days: 533 contributions on 46 active days</title>
-  <desc id="card-desc">MoonBorn0 GitHub contributions from 2026-01-02 to 2027-01-01: 533 total contributions across 46 of 365 days (daily average 1.5), current streak 0 days, longest streak 10 days, best day 68 on Dec 22.</desc>
+  <title id="card-title">MoonBorn0 contributions, last 365 days: 535 contributions on 47 active days</title>
+  <desc id="card-desc">MoonBorn0 GitHub contributions from 2026-01-03 to 2027-01-02: 535 total contributions across 47 of 365 days (daily average 1.5), current streak 1 days, longest streak 10 days, best day 68 on Dec 22.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     @keyframes fade-up {
@@ -27,20 +27,20 @@
   <rect x="0.5" y="0.5" width="839" height="299" rx="14" ry="14" fill="#081817" stroke="#28423c" stroke-width="1" />
   <g class="header">
     <text x="24" y="38" font-size="18" font-weight="700" fill="#d5f5e6">Last 365 days</text>
-    <text x="816" y="37" text-anchor="end" font-size="12" fill="#a8bbad">Updated 2027-01-01</text>
+    <text x="816" y="37" text-anchor="end" font-size="12" fill="#a8bbad">Updated 2027-01-02</text>
   </g>
   <g class="stats">
     <rect x="24" y="54" width="189" height="62" rx="10" ry="10" fill="#173530" stroke="#28423c" stroke-width="1" />
     <text x="38" y="74" font-size="11" font-weight="600" fill="#a8bbad">Contributions</text>
-    <text x="38" y="102" class="stat-val" font-size="19" font-weight="700" fill="#d5f5e6" style="animation-delay: 0.05s">533</text>
+    <text x="38" y="102" class="stat-val" font-size="19" font-weight="700" fill="#d5f5e6" style="animation-delay: 0.05s">535</text>
     <text x="199" y="101" text-anchor="end" class="stat-val" font-size="11" fill="#a8bbad" style="animation-delay: 0.05s">1.5/day</text>
     <rect x="225" y="54" width="189" height="62" rx="10" ry="10" fill="#173530" stroke="#28423c" stroke-width="1" />
     <text x="239" y="74" font-size="11" font-weight="600" fill="#a8bbad">Active days</text>
-    <text x="239" y="102" class="stat-val" font-size="19" font-weight="700" fill="#d5f5e6" style="animation-delay: 0.12s">46 / 365</text>
+    <text x="239" y="102" class="stat-val" font-size="19" font-weight="700" fill="#d5f5e6" style="animation-delay: 0.12s">47 / 365</text>
     <rect x="426" y="54" width="189" height="62" rx="10" ry="10" fill="#173530" stroke="#28423c" stroke-width="1" />
     <text x="440" y="74" font-size="11" font-weight="600" fill="#a8bbad">Current streak</text>
     <text x="601" y="74" text-anchor="end" class="stat-val" font-size="11" font-weight="600" fill="#a8bbad" style="animation-delay: 0.19s">max 10d</text>
-    <text x="440" y="102" class="stat-val" font-size="19" font-weight="700" fill="#d5f5e6" style="animation-delay: 0.19s">0 days</text>
+    <text x="440" y="102" class="stat-val" font-size="19" font-weight="700" fill="#d5f5e6" style="animation-delay: 0.19s">1 day</text>
     <rect x="627" y="54" width="189" height="62" rx="10" ry="10" fill="#173530" stroke="#28423c" stroke-width="1" />
     <text x="641" y="74" font-size="11" font-weight="600" fill="#a8bbad">Best day</text>
     <text x="641" y="102" class="stat-val" font-size="19" font-weight="700" fill="#d5f5e6" style="animation-delay: 0.26s">68 · Dec 22</text>
@@ -68,7 +68,6 @@
       <text x="776.0" y="156" text-anchor="start" font-size="10" fill="#a8bbad">Jan</text>
     </g>
     <g class="heatmap-cells">
-      <rect class="cell" data-date="2026-01-02" data-count="0" data-level="0" x="74.0" y="230.5" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 0.000s" />
       <rect class="cell" data-date="2026-01-03" data-count="0" data-level="0" x="74.0" y="244.0" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 0.000s" />
       <rect class="cell" data-date="2026-01-04" data-count="0" data-level="0" x="87.5" y="163.0" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 0.020s" />
       <rect class="cell" data-date="2026-01-05" data-count="0" data-level="0" x="87.5" y="176.5" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 0.020s" />
@@ -432,7 +431,8 @@
       <rect class="cell" data-date="2026-12-29" data-count="13" data-level="3" x="776.0" y="190.0" width="11.0" height="11.0" rx="2" ry="2" fill="#79c889" style="animation-delay: 1.050s" />
       <rect class="cell" data-date="2026-12-30" data-count="7" data-level="3" x="776.0" y="203.5" width="11.0" height="11.0" rx="2" ry="2" fill="#79c889" style="animation-delay: 1.050s" />
       <rect class="cell" data-date="2026-12-31" data-count="0" data-level="0" x="776.0" y="217.0" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 1.050s" />
-      <rect class="cell" data-date="2027-01-01" data-count="0" data-level="0" x="776.0" y="230.5" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 1.050s" />
+      <rect class="cell" data-date="2027-01-01" data-count="2" data-level="1" x="776.0" y="230.5" width="11.0" height="11.0" rx="2" ry="2" fill="#32674f" style="animation-delay: 1.050s" />
+      <rect class="cell" data-date="2027-01-02" data-count="0" data-level="0" x="776.0" y="244.0" width="11.0" height="11.0" rx="2" ry="2" fill="#315044" style="animation-delay: 1.050s" />
     </g>
     <text x="747.0" y="142" text-anchor="middle" class="best-label" font-size="10" font-weight="600" fill="#d5f5e6">68 · Dec 22</text>
     <g class="legend">
